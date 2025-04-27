@@ -34,13 +34,13 @@
 ### 메뉴
 
 - **POST**
-  - [메뉴 등록하기]
+  - [메뉴 등록하기](https://github.com/xaehub/Spring-Rider/wiki/%EB%A9%94%EB%89%B4-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)
 
 - **PATCH**
-  - [메뉴 수정하기]
+  - [메뉴 수정하기](https://github.com/xaehub/Spring-Rider/wiki/%EB%A9%94%EB%89%B4-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
 
 - **DELETE**
-  - [메뉴 삭제하기]
+  - [메뉴 삭제하기](https://github.com/xaehub/Spring-Rider/wiki/%EB%A9%94%EB%89%B4-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)
 
 ---
 
