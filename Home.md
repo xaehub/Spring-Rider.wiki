@@ -47,16 +47,16 @@
 ### 장바구니
 
 - **GET**
-  - [장바구니 조회하기]
+  - [장바구니 조회하기](https://github.com/xaehub/Spring-Rider/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 
 - **POST**
-  - [장바구니 추가하기]
+  - [장바구니 추가하기](https://github.com/xaehub/Spring-Rider/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
 
 - **PATCH**
-  - [장바구니 항목 수정하기]
+  - [장바구니 항목 수정하기](https://github.com/xaehub/Spring-Rider/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%ED%95%AD%EB%AA%A9-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
 
 - **DELETE**
-  - [장바구니 삭제하기]
+  - [장바구니 삭제하기](https://github.com/xaehub/Spring-Rider/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)
 
 
 ---
