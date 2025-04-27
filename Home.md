@@ -20,14 +20,14 @@
 
 ### 가게
 - **GET**
-  - [가게 전체 조회하기]
-  - [가게 단건 조회하기]
+  - [가게 전체 조회하기](https://github.com/xaehub/Spring-Rider/wiki/%EA%B0%80%EA%B2%8C-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
+  - [가게 단건 조회하기](https://github.com/xaehub/Spring-Rider/wiki/%EA%B0%80%EA%B2%8C-%EB%8B%A8%EA%B1%B4-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 
 - **POST**
-  - [가게 생성하기]
+  - [가게 생성하기](https://github.com/xaehub/Spring-Rider/wiki/%EA%B0%80%EA%B2%8C-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 
 - **PUT**
-  - [가게 수정하기]
+  - [가게 수정하기](https://github.com/xaehub/Spring-Rider/wiki/%EA%B0%80%EA%B2%8C-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
 
 ---
 
