@@ -10,7 +10,7 @@
   - [프로필 수정하기](https://github.com/xaehub/Spring-Rider/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
 
 - **PUT**
-  - [비밀번호 수정하기](https://github.com/xaehub/Spring-Rider/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%95%98%EA%B8%B0)
+  - [비밀번호 수정하기](https://github.com/xaehub/Spring-Rider/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
 
 - **DELETE**
   - [회원탈퇴하기](https://github.com/xaehub/Spring-Rider/wiki/%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4%ED%95%98%EA%B8%B0)
