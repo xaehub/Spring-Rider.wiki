@@ -1,5 +1,10 @@
 ## 📌 BASE URI: https://localhost:8080/
 
+### ERD
+![spring_rider](https://github.com/user-attachments/assets/1ee26a7a-ed4b-45af-9c57-7473755c79a9)
+
+---
+
 ### 회원
 
 - **POST**
